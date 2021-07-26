@@ -1,1 +1,1 @@
-Welcome to the ipregistry-java wiki!
+* [Releasing](https://github.com/ipregistry/ipregistry-java/wiki/Releasing)
